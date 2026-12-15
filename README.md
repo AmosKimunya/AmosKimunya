@@ -1,14 +1,14 @@
 <h1 align="center">Hi 👋, I'm Amos</h1>
-<img src="https://raw.githubusercontent.com/amoskim318/amoskim318/refs/heads/main/assets/home.svg" width="1000">
+<img src="https://raw.githubusercontent.com/amoskim318/AmosKimunya/refs/heads/main/assets/home.svg" width="1000">
 
 ## 🚀 About Me
 
 - 💻 Cybersecurity Learner
 - 🛡️ Bug Bounty Hunter
 
-![Stats](https://github-readme-stats.vercel.app/api?username=amoskim318&show_icons=true&theme=radical)
+![Stats](https://github-readme-stats.vercel.app/api?username=AmosKimunya&show_icons=true&theme=radical)
 
-![Streak](https://streak-stats.demolab.com?user=amoskim318&theme=radical)
+![Streak](https://streak-stats.demolab.com?user=AMosKimunya&theme=radical)
 
 ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amoskim318&layout=compact&theme=radical)
 
