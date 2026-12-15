@@ -10,7 +10,7 @@
 
 ![Streak](https://streak-stats.demolab.com?user=AMosKimunya&theme=radical)
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amoskim318&layout=compact&theme=radical)
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AmosKimunya&layout=compact&theme=radical)
 
 ---
 
