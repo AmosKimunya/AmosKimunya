@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Amos</h1>
-<img src="https://raw.githubusercontent.com/AmosKimunya/refs/heads/main/assets/home.svg" width="1000">
+<img src="https://raw.githubusercontent.com/AmosKimunya/AmosKimunya/main/assets/home.svg" width="1000" alt="Home">
 
 ## 🚀 About Me
 
